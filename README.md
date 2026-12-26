@@ -4,11 +4,11 @@
 **Repozitoriya:** https://github.com/Pharmexpert/soff
 **Google Search Console:** https://search.google.com/search-console?resource_id=https%3A%2F%2Fpharmexpert.github.io%2Fsoff%2F
 
-Bu sayt Soff.uz platformasidagi 506668-raqamli sotuvchi do'konining 728 ta tasdiqlangan
+Bu sayt Soff.uz platformasidagi 506668-raqamli sotuvchi do'konining 730 ta tasdiqlangan
 mahsulotiga xaridorlarni yo'naltiradi. Har bir karta to'g'ridan-to'g'ri o'sha mahsulotning
 Soff.uz sahifasini ochadi — sayt hech narsa sotmaydi, faqat katalog vazifasini bajaradi.
 
-Sayt 2026-yil 25-dekabr kuni ishga tushirildi. Google Search Console'da egalik tasdiqlandi
+Sayt 2026-yil 25-dekabr kuni ishga tushirildi, 26-dekabrda 730 ta mahsulotga yangilandi. Google Search Console'da egalik tasdiqlandi
 (HTML-fayl usuli), sitemap yuborildi, indeksatsiya so'raldi.
 
 ## Tuzilishi — 21 ta indekslanadigan sahifa
@@ -19,7 +19,7 @@ JavaScript qidiruvi, kategoriya sahifalarida esa shu bo'lim ichida qidiruv ishla
 
 | Sahifa | Materiallar soni |
 |---|---|
-| [Bosh sahifa](https://pharmexpert.github.io/soff/) | 728 (qidiruv orqali hammasi) |
+| [Bosh sahifa](https://pharmexpert.github.io/soff/) | 730 (qidiruv orqali hammasi) |
 | [Excel va biznes vositalari](https://pharmexpert.github.io/soff/excel.html) | 144 |
 | [Ta'lim muassasasi hujjatlari](https://pharmexpert.github.io/soff/hujjatlar.html) | 119 |
 | [Mavzulashtirilgan testlar](https://pharmexpert.github.io/soff/testlar.html) | 100 |
@@ -28,10 +28,10 @@ JavaScript qidiruvi, kategoriya sahifalarida esa shu bo'lim ichida qidiruv ishla
 | [Hisob-kitob qo'llanmalari](https://pharmexpert.github.io/soff/hisob-kitob.html) | 35 |
 | [Dars ishlanmalar va tadbir ssenariylari](https://pharmexpert.github.io/soff/dars-ishlanmalar.html) | 33 |
 | [Fan ma'lumotnomalari va jadvallar](https://pharmexpert.github.io/soff/malumotnomalar.html) | 33 |
-| [Kadrlar va mehnat hujjatlari](https://pharmexpert.github.io/soff/kadrlar-mehnat.html) | 29 |
+| [Kadrlar va mehnat hujjatlari](https://pharmexpert.github.io/soff/kadrlar-mehnat.html) | 30 |
 | [Maktab boshqaruvi va rahbariyat hujjatlari](https://pharmexpert.github.io/soff/maktab-boshqaruvi.html) | 27 |
 | [Xavfsizlik, mehnat muhofazasi va sanitariya](https://pharmexpert.github.io/soff/xavfsizlik.html) | 19 |
-| [Xo'jalik, moliya va inventar](https://pharmexpert.github.io/soff/xojalik-moliya.html) | 18 |
+| [Xo'jalik, moliya va inventar](https://pharmexpert.github.io/soff/xojalik-moliya.html) | 19 |
 | [Dasturlash va IT](https://pharmexpert.github.io/soff/dasturlash.html) | 16 |
 | [Kimyo va biologiya](https://pharmexpert.github.io/soff/kimyo-biologiya.html) | 15 |
 | [Fizika](https://pharmexpert.github.io/soff/fizika.html) | 14 |
