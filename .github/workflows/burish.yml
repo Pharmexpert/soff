@@ -1,0 +1,31 @@
+# Sahifalar jamlanma.uz saytiga ko'chgan. Eski sahifalar bu yerga qayta yuklansa, burish avtomatik tiklanadi.
+name: jamlanma.uz ga burishni saqlash
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: burish
+jobs:
+  burish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Eski sahifalarni qayta burish
+        run: python3 .github/qayta_burish.py . "soff=."
+      - name: Saqlash va saytni yangilash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then echo "Hammasi joyida"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qam "Sahifalar jamlanma.uz ga qayta burildi"
+          git pull -q --rebase && git push -q
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"
